@@ -20,7 +20,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-slagqduj@36ls_8$&iv5p*ni-7w_7dd)m%w0x8j1u=jcuzl^h2'
+SECRET_KEY = 'django-insecure-^3amxc!6n11hsjj&2q6mybo@_y^8)xgn(k$f*(!u8(wk$&1)85'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'blog',
 ]
 
 MIDDLEWARE = [
@@ -105,7 +106,7 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LANGUAGE_CODE = 'en-us'
 
-TIME_ZONE = "Asia/Jakarta"
+TIME_ZONE = 'Asia/Jakarta'
 
 USE_I18N = True
 
